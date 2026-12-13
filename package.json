@@ -1,0 +1,21 @@
+{
+  "name": "casino_no_money",
+  "version": "1.0.0",
+  "description": "Casino No Money — a fake-currency browser casino: baccarat, blackjack, european roulette, 5 card draw, horse betting, ride the bus, keno, plinko.",
+  "scripts": {
+    "test": "node test/smoke.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/semalewijnse2014-prog/casino_no_money.git"
+  },
+  "keywords": ["casino", "games", "html", "css", "javascript"],
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/semalewijnse2014-prog/casino_no_money/issues"
+  },
+  "homepage": "https://semalewijnse2014-prog.github.io/casino_no_money/",
+  "devDependencies": {
+    "jsdom": "^31.3.0"
+  }
+}
