@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Casino No Money — Fake Chips Casino</title>
+<meta name="description" content="A browser casino with fake currency only: baccarat, blackjack, european roulette, 5 card draw, horse betting, ride the bus, keno and plinko.">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎲</text></svg>">
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="#/">🎲 Casino <span>No&nbsp;Money</span></a>
+  <div class="topbar-mid">
+    <span class="fake-badge" title="This casino only uses fake currency. Nothing here has real value.">FAKE CURRENCY ONLY</span>
+  </div>
+  <div class="balance-box" title="Your chip balance (saved in this browser)">
+    💰 <span id="balance">1,000</span> <span class="balance-label">chips</span>
+  </div>
+</header>
+
+<main id="app">
+
+  <!-- ============ LOBBY ============ -->
+  <section id="view-lobby" class="view active">
+    <div class="lobby-hero">
+      <h1>Pick your game</h1>
+      <p>Every chip here is fake. Win big, go broke, ask the admin for more — it's all for fun.</p>
+    </div>
+    <div id="lobby-grid" class="lobby-grid"><!-- built by main.js --></div>
+  </section>
+
+  <!-- ============ GAME VIEWS ============ -->
+  <section id="view-baccarat"   class="view game-view"></section>
+  <section id="view-blackjack"  class="view game-view"></section>
+  <section id="view-roulette"   class="view game-view"></section>
+  <section id="view-fivedraw"   class="view game-view"></section>
+  <section id="view-horse"      class="view game-view"></section>
+  <section id="view-bus"        class="view game-view"></section>
+  <section id="view-keno"       class="view game-view"></section>
+  <section id="view-plinko"     class="view game-view"></section>
+
+  <!-- ============ ADMIN ============ -->
+  <section id="view-admin" class="view"></section>
+
+</main>
+
+<footer class="footer">
+  <div>Casino No Money — entertainment only. All currency is fake and worthless.</div>
+  <nav class="footer-nav">
+    <a href="#/">Lobby</a>
+    <a href="#/admin" id="admin-link">⚙ Admin</a>
+  </nav>
+</footer>
+
+<div id="modal-root"></div>
+<div id="toast-root"></div>
+
+<script src="js/core.js"></script>
+<script src="js/games/baccarat.js"></script>
+<script src="js/games/blackjack.js"></script>
+<script src="js/games/roulette.js"></script>
+<script src="js/games/fivedraw.js"></script>
+<script src="js/games/horse.js"></script>
+<script src="js/games/bus.js"></script>
+<script src="js/games/keno.js"></script>
+<script src="js/games/plinko.js"></script>
+<script src="js/admin.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
